@@ -13,6 +13,7 @@ THE EDIT is a minimalist white T-shirt brand concept for young professionals. It
 - [Storefront](https://grrvbwpv6g-create.github.io/is117-brand-studio/)
 - [Live style guide](https://grrvbwpv6g-create.github.io/is117-brand-studio/styleguide.html)
 - [Design studio](https://grrvbwpv6g-create.github.io/is117-brand-studio/studio.html)
+- [Project Plan](https://grrvbwpv6g-create.github.io/is117-brand-studio/plan.html)
 
 ## Brand identity
 
