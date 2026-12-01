@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="THE EDIT storefront design and development plan."
+    />
+    <title>THE EDIT | Project Plan</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header wrap">
+      <a href="index.html">THE EDIT</a>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Storefront</a>
+        |
+        <a href="styleguide.html">Style Guide</a>
+        |
+        <a href="studio.html">Design Studio</a>
+      </nav>
+    </header>
+
+    <main id="plan" class="wrap">
+      <h1>THE EDIT — Project Plan</h1>
+      <p>Ghazia Javed | IS117 | December 1, 2026</p>
+      <p>
+        Status: Initial plan. Implementation, testing, and peer review are
+        pending.
+      </p>
+
+      <section>
+        <h2>1. Research and Target Shopper</h2>
+        <p>
+          THE EDIT is a minimalist white T-shirt brand designed for young
+          professionals who want to look polished and confident through simple
+          everyday styling.
+        </p>
+        <p>
+          My research from November 9, 2026, compared UNIQLO, Everlane, and COS.
+        </p>
+        <ul>
+          <li>
+            <a href="https://www.uniqlo.com/us/en/">UNIQLO</a>: Practical
+            product information and everyday essentials.
+          </li>
+          <li>
+            <a href="https://www.everlane.com/">Everlane</a>: Versatile wardrobe
+            essentials and styling.
+          </li>
+          <li>
+            <a href="https://www.cos.com/en-us/">COS</a>: Refined visual design
+            and garment presentation.
+          </li>
+        </ul>
+        <p>
+          These observations suggest that THE EDIT should combine clear product
+          information with a sophisticated shopping experience.
+        </p>
+        <h3>Shopper hypothesis</h3>
+        <p>
+          My target shopper is a 25-year-old young professional looking for a
+          versatile white T-shirt for everyday and smart-casual outfits. The
+          shopper wants to look polished and needs clear information about size,
+          price, and styling.
+        </p>
+        <p>
+          This persona is an assumption based on my research, not a verified
+          customer interview.
+        </p>
+      </section>
+
+      <section>
+        <h2>2. Brand Identity and Honest Persuasion</h2>
+        <ul>
+          <li>Brand: THE EDIT</li>
+          <li>Brand promise: Effortless Confidence</li>
+          <li>Position: Premium Minimalist Essential</li>
+          <li>Archetype: The Ruler</li>
+          <li>Voice: Confident, sophisticated, and minimalist</li>
+          <li>Visual direction: Modernist</li>
+        </ul>
+        <p>
+          I will use neutral colors, clean typography, organized layouts, and
+          generous whitespace to maintain the existing brand identity.
+        </p>
+        <h3>Two honest persuasion techniques</h3>
+        <ul>
+          <li>
+            <strong>Unity:</strong> Connect with shoppers who value simplicity
+            and confident everyday style.
+          </li>
+          <li>
+            <strong>Commitment and Consistency:</strong> Allow shoppers to
+            voluntarily choose Casual or Smart Casual and provide a styling
+            suggestion based on their preference.
+          </li>
+        </ul>
+        <p>
+          The website will avoid fake reviews, false scarcity, misleading
+          discounts, and unsupported product claims.
+        </p>
+      </section>
+
+      <section>
+        <h2>3. Two Storefront Designs</h2>
+        <h3>Version A — Product-first</h3>
+        <p>
+          The shopper sees the shirt, fictional price, description, size guide,
+          size selection, and shopping bag action first. This design focuses on
+          a direct purchasing experience.
+        </p>
+        <h3>Version B — Lifestyle-first</h3>
+        <p>
+          The shopper first explores Casual and Smart Casual styling suggestions
+          before selecting a size and adding the shirt to the shopping bag.
+        </p>
+        <h3>Comparison and preferred design</h3>
+        <p>
+          Version A may help shoppers complete their purchase more quickly.
+          Version B may help shoppers feel more confident about how to style the
+          shirt.
+        </p>
+        <p>
+          My preferred design is Version A because its direct layout fits the
+          needs of busy young professionals. Both versions will be developed for
+          comparison.
+        </p>
+        <p>
+          Both versions will use the same shopper, white T-shirt, fictional
+          price of $28, brand identity, size options, and checkout
+          functionality. The expected benefits are hypotheses that still need
+          testing.
+        </p>
+      </section>
+
+      <section>
+        <h2>4. Development Tools</h2>
+        <ul>
+          <li>HTML: Structure the storefront and checkout.</li>
+          <li>CSS: Maintain the visual identity and responsive design.</li>
+          <li>JavaScript: Manage sizes, quantities, totals, and orders.</li>
+          <li>localStorage: Save and recover demo order information.</li>
+          <li>GitHub Pages: Publish both storefront versions.</li>
+          <li>Playwright: Test shopping interactions and accessibility.</li>
+          <li>GitHub Issues: Document feedback and improvements.</li>
+        </ul>
+        <p>
+          I considered React as an alternative because it supports reusable
+          components and state management. However, I chose HTML, CSS, and
+          JavaScript because my existing storefront already uses these tools.
+          This avoids an unnecessary rebuild and supports the planned shopping
+          functionality.
+        </p>
+      </section>
+
+      <section>
+        <h2>5. User Stories and Acceptance Checks</h2>
+
+        <h3>Story 1 — Product Information</h3>
+        <p>
+          As a shopper, I want to see the shirt's price and description so that
+          I can decide whether it suits my needs.
+        </p>
+        <p>
+          <strong>Check:</strong> Verify that both versions display the same
+          product information and fictional price of $28.
+        </p>
+
+        <h3>Story 2 — Size Selection</h3>
+        <p>
+          As a shopper, I want to view a size guide and select my size so that I
+          can make an informed choice.
+        </p>
+        <p>
+          <strong>Check:</strong> Open the size guide on a phone, select Medium,
+          and verify that the shopping bag displays the selected size. Any
+          sample sizing information must be clearly labeled as fictional.
+        </p>
+
+        <h3>Story 3 — Shopping Bag</h3>
+        <p>
+          As a shopper, I want to review my selected items and total so that I
+          know what I am ordering.
+        </p>
+        <p>
+          <strong>Check:</strong> Add two shirts and verify the correct sizes,
+          quantities, and demo total of $56.
+        </p>
+
+        <h3>Story 4 — Demo Checkout</h3>
+        <p>
+          As a shopper, I want to complete a demo order so that I can finish my
+          shopping experience.
+        </p>
+        <p>
+          <strong>Check:</strong> Complete checkout using fictional data and
+          verify that an order reference and total appear.
+        </p>
+
+        <h3>Story 5 — Order Recovery</h3>
+        <p>
+          As a shopper, I want to recover my order after refreshing the website
+          so that I do not lose my order information.
+        </p>
+        <p>
+          <strong>Check:</strong> Record the order reference and total, refresh
+          the website, and verify that both remain unchanged.
+        </p>
+
+        <p>All acceptance checks are planned and have not been completed.</p>
+      </section>
+
+      <section>
+        <h2>6. Demo Checkout and Browser Storage</h2>
+        <p>
+          The checkout will be a classroom demonstration hosted on GitHub Pages.
+          No real purchases or payments will occur.
+        </p>
+        <ol>
+          <li>Select a shirt size and add the shirt to the bag.</li>
+          <li>Review the selected items, quantities, and total.</li>
+          <li>Complete the demo checkout using fictional data.</li>
+          <li>Generate a unique demo order reference.</li>
+          <li>Save the order using JavaScript and localStorage.</li>
+          <li>Display the order reference and total.</li>
+          <li>Retrieve and display the saved order after refreshing.</li>
+        </ol>
+        <p>
+          JavaScript will convert the order object into a JSON string using
+          JSON.stringify() and save it with localStorage.setItem(). When the
+          page reloads, JavaScript will retrieve the saved data using
+          localStorage.getItem() and JSON.parse().
+        </p>
+        <p>
+          The saved information will include the original order reference,
+          product, size, quantity, and total. Refreshing the page should not
+          generate a new reference or change the saved total.
+        </p>
+        <h3>Example demo order</h3>
+        <ul>
+          <li>Order reference: EDIT-1001</li>
+          <li>Product: White Essential T-shirt</li>
+          <li>Size: Medium</li>
+          <li>Quantity: 1</li>
+          <li>Demo total: $28.00</li>
+        </ul>
+        <p>
+          This example is illustrative, not an actual completed order. Recovery
+          will be tested in the same browser and on the same website.
+        </p>
+      </section>
+
+      <section>
+        <h2>7. React Concepts</h2>
+        <p>
+          A component is a reusable part of a website. In THE EDIT, the product
+          card, size selector, shopping bag, and order confirmation could be
+          reusable components across both storefront versions.
+        </p>
+        <p>
+          State is information that changes when a user interacts with a
+          website. The selected shirt size, shopping bag quantity, and order
+          total are examples of state in THE EDIT.
+        </p>
+        <p>
+          Although I plan to continue using HTML, CSS, and JavaScript, I can
+          apply these ideas by organizing reusable interface elements and
+          managing changing shopping information.
+        </p>
+        <p>
+          <a href="https://www.youtube.com/watch?v=8pDqJVdNa44">
+            Assigned React documentary
+          </a>
+          — personal viewing and reflection still to be confirmed.
+        </p>
+      </section>
+
+      <section>
+        <h2>8. Accessibility and Privacy Checks</h2>
+        <h3>Keyboard check</h3>
+        <ul>
+          <li>Navigate using Tab and Shift + Tab.</li>
+          <li>Use arrow keys to select a shirt size.</li>
+          <li>Use Enter or Space to activate buttons.</li>
+          <li>Verify visible keyboard focus.</li>
+          <li>Complete demo checkout without a mouse.</li>
+        </ul>
+
+        <h3>Phone check</h3>
+        <ul>
+          <li>Open both storefront versions on a phone.</li>
+          <li>Check readability and button accessibility.</li>
+          <li>Check for unwanted horizontal scrolling.</li>
+          <li>Select a size and complete demo checkout.</li>
+          <li>Refresh and verify saved order information.</li>
+        </ul>
+
+        <h3>Privacy protection</h3>
+        <ul>
+          <li>Use fictional checkout data only.</li>
+          <li>Do not collect real payment or personal information.</li>
+          <li>Store only non-sensitive demo order information.</li>
+          <li>Provide an option to clear saved demo orders.</li>
+        </ul>
+        <p>These checks are planned for the Build and Improve stages.</p>
+      </section>
+
+      <section>
+        <h2>9. Measurement Plan</h2>
+        <p><strong>Metric:</strong> Demo checkout completion rate.</p>
+        <p><strong>Tool:</strong> Google Analytics 4.</p>
+        <p>
+          I would measure the percentage of shoppers who begin the shopping task
+          and successfully complete demo checkout in each version.
+        </p>
+        <p>
+          Comparing completion rates could help determine which design better
+          supports the shopper. Analytics would distinguish Version A and
+          Version B without collecting personal or payment information.
+        </p>
+        <p>
+          This is a measurement plan only. Analytics has not been installed, and
+          no results have been collected.
+        </p>
+      </section>
+
+      <section>
+        <h2>10. AI Assistance and Decision Record</h2>
+        <p>
+          I used ChatGPT to review my existing research and discuss individual
+          planning decisions before requesting code.
+        </p>
+        <ul>
+          <li>
+            AI suggested keeping young professionals as the target audience. I
+            accepted this suggestion.
+          </li>
+          <li>
+            AI suggested product-first and lifestyle-first designs. The
+            preferred plan is the product-first design.
+          </li>
+          <li>
+            AI compared JavaScript and React. I approved continuing with the
+            existing development tools.
+          </li>
+          <li>
+            AI suggested five user stories and acceptance checks. I approved all
+            five stories.
+          </li>
+          <li>
+            AI suggested localStorage for demo order recovery. I approved this
+            approach.
+          </li>
+          <li>
+            AI suggested accessibility checks and measuring demo checkout
+            completion. I accepted these suggestions.
+          </li>
+        </ul>
+        <p>
+          The proposed decisions were discussed individually before preparing
+          this documentation. The illustrative order price was adjusted to match
+          the existing storefront's fictional $28 price.
+        </p>
+        <p>
+          AI helped draft the planning documentation. I remain responsible for
+          reviewing the content, explaining my decisions, and verifying the
+          implementation.
+        </p>
+      </section>
+
+      <section>
+        <h2>11. Peer Feedback and Revision</h2>
+        <p>Review partner: Muniba Sarwar (mfnu906-ship-it).</p>
+        <p>Status: Plan review pending.</p>
+        <p>
+          My reviewer will be asked to explain the order recovery story and
+          describe how to test it. I will review the feedback, decide what to
+          fix or investigate, and revise this plan accordingly.
+        </p>
+        <p>
+          I will reference the relevant GitHub issue in my revision commit and
+          ask the reviewer to check the revision before closing the issue.
+        </p>
+        <p>
+          Previous research feedback is documented in the repository. New Plan
+          feedback and revisions will be added here when received.
+        </p>
+      </section>
+
+      <section>
+        <h2>12. Project Links</h2>
+        <ul>
+          <li>
+            <a href="index.html">THE EDIT Storefront</a>
+          </li>
+          <li>
+            <a href="https://github.com/grrvbwpv6g-create/is117-brand-studio">
+              GitHub Repository
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://github.com/grrvbwpv6g-create/is117-brand-studio/blob/main/SPEC.md"
+            >
+              Research and Brand Decisions
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://github.com/grrvbwpv6g-create/is117-brand-studio/issues"
+            >
+              GitHub Issues and Peer Feedback
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://keithwilliams.org/is117-demo-days/process/project-plan/"
+            >
+              IS117 Project Plan Guide
+            </a>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="site-footer wrap">
+      <p>THE EDIT | Effortless Confidence</p>
+      <p>IS117 Individual T-shirt Project</p>
+    </footer>
+  </body>
+</html>
