@@ -187,11 +187,13 @@ I want THE EDIT to combine a sophisticated appearance with simple, understandabl
 **Review partner:** Muniba Sarwar (GitHub: mfnu906-ship-it).
 
 **Incoming feedback issues:** Muniba reviewed my THE EDIT Brand Studio project and created three issues:
+
 - [Issue #5](https://github.com/grrvbwpv6g-create/is117-brand-studio/issues/5): Remove remaining starter-template instructions from the style guide.
 - [Issue #6](https://github.com/grrvbwpv6g-create/is117-brand-studio/issues/6): Fix the README link in the website footer.
 - [Issue #7](https://github.com/grrvbwpv6g-create/is117-brand-studio/issues/7): Add an introduction to the style guide hero section.
 
 **My review of my classmate's project:** I reviewed Muniba's PUREFORM Brand Studio and created three constructive feedback issues:
+
 - [Issue #5](https://github.com/mfnu906-ship-it/is117-brand-studio/issues/5): Update the homepage's "in progress" message.
 - [Issue #6](https://github.com/mfnu906-ship-it/is117-brand-studio/issues/6): Clarify the brand status in the style guide.
 - [Issue #7](https://github.com/mfnu906-ship-it/is117-brand-studio/issues/7): Update the studio logo's alt text to reflect PUREFORM.
