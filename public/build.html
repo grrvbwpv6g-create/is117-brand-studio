@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>THE EDIT | Build A/B</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header wrap">
+      <a href="index.html">THE EDIT</a>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Storefront</a> |
+        <a href="plan.html">Project Plan</a> |
+        <a href="build.html" aria-current="page">Build A/B</a>
+      </nav>
+    </header>
+
+    <main class="wrap" id="build">
+      <h1>THE EDIT — Build A/B</h1>
+      <p>Ghazia Javed | IS117 | December 3, 2026</p>
+      <p>
+        <strong>Status:</strong> Implementation and automated testing completed.
+        Live browser verification and peer review pending.
+      </p>
+
+      <section>
+        <h2>1. Project Goal</h2>
+        <p>
+          Build and compare two shopping experiences for the same white T-shirt
+          while maintaining THE EDIT's minimalist brand identity and focus on
+          young professionals.
+        </p>
+      </section>
+
+      <section>
+        <h2>2. Storefront Versions</h2>
+
+        <h3>Version A — Product-first</h3>
+        <p>
+          Presents product information, price, size selection, quantity, and the
+          shopping action before optional styling suggestions.
+        </p>
+        <p><a href="shop-a.html">Open Version A</a></p>
+
+        <h3>Version B — Lifestyle-first</h3>
+        <p>
+          Presents styling suggestions before the price and purchasing controls
+          to emphasize everyday versatility.
+        </p>
+        <p><a href="shop-b.html">Open Version B</a></p>
+
+        <p>
+          Both versions reuse the same logo, product image, CSS, fictional $28
+          price, size options, and shared JavaScript.
+        </p>
+      </section>
+
+      <section>
+        <h2>3. Repository and Setup</h2>
+        <ul>
+          <li>
+            <a href="https://github.com/grrvbwpv6g-create/is117-brand-studio">
+              GitHub Repository
+            </a>
+          </li>
+          <li><a href="plan.html">Approved Project Plan</a></li>
+          <li>
+            <a
+              href="https://github.com/grrvbwpv6g-create/is117-brand-studio/issues/12"
+            >
+              GitHub Issue #12
+            </a>
+          </li>
+        </ul>
+
+        <p>
+          Development tools: HTML, CSS, JavaScript, Codespaces, Playwright,
+          localStorage, and GitHub Pages.
+        </p>
+
+        <pre><code>npm ci
+npx playwright install --with-deps chromium
+npm run dev
+npm run check</code></pre>
+      </section>
+
+      <section>
+        <h2>4. Automated Acceptance Checks</h2>
+        <p>Test date: December 3, 2026.</p>
+        <ul>
+          <li>Same fictional $28 shirt in both versions: Passed.</li>
+          <li>Missing size validation: Passed.</li>
+          <li>Invalid quantity validation: Passed.</li>
+          <li>Medium size, quantity two, total $56.00: Passed.</li>
+          <li>Empty shopping bag checkout prevention: Passed.</li>
+          <li>Missing fictional customer name validation: Passed.</li>
+          <li>Demo order reference generation: Passed.</li>
+          <li>Order reference and total recovery after reload: Passed.</li>
+          <li>Clear order history and empty-history message: Passed.</li>
+          <li>375-pixel mobile layout checks: Passed.</li>
+        </ul>
+
+        <p>
+          <strong>Final result:</strong> npm run check completed successfully,
+          including all 14 Playwright browser tests.
+        </p>
+      </section>
+
+      <section>
+        <h2>5. Problems Found and Resolved</h2>
+        <p>
+          Initially, browser tests could not run because Chromium and its Linux
+          dependencies were missing from Codespaces. Installing the required
+          dependencies resolved this issue.
+        </p>
+        <p>
+          Two purchase tests subsequently failed when correcting an invalid
+          quantity. The shared validation handler was changed from the change
+          event to the input event so that feedback updates immediately while
+          editing.
+        </p>
+        <p>
+          Both purchase tests passed after the revision. The complete project
+          check was then repeated, with all 14 browser tests passing.
+        </p>
+      </section>
+
+      <section>
+        <h2>6. Personal Browser Verification</h2>
+        <p>
+          Planned task: Purchase two Medium white T-shirts using fictional
+          information in each version.
+        </p>
+
+        <h3>Version A</h3>
+        <p id="result-a">Manual verification pending.</p>
+
+        <h3>Version B</h3>
+        <p id="result-b">Manual verification pending.</p>
+      </section>
+
+      <section>
+        <h2>7. Classmate Review</h2>
+        <p>
+          Independent shopping task: Buy two Medium white T-shirts in both
+          versions without coaching.
+        </p>
+        <p>Review request and feedback pending.</p>
+        <p>
+          Hesitation points and reviewer observations will be recorded after the
+          actual review.
+        </p>
+      </section>
+
+      <section>
+        <h2>8. Preferred Version</h2>
+        <p>
+          My initial Project Plan favors Version A because a direct shopping
+          experience may better support busy young professionals. The final
+          launch decision will follow personal testing and classmate feedback.
+        </p>
+      </section>
+
+      <section>
+        <h2>9. AI Assistance and Understanding</h2>
+        <p>
+          ChatGPT assisted with implementing the two storefronts, shared
+          checkout logic, automated tests, troubleshooting, and drafting this
+          Build record.
+        </p>
+        <p>
+          Both versions share one JavaScript product object. JavaScript
+          calculates the shopping bag total and saves completed demo orders
+          using localStorage. Reloading the website retrieves the saved order
+          without creating a new order.
+        </p>
+        <p>
+          Only fictional checkout information is used. Customer names are not
+          saved, and no actual payments occur.
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer wrap">
+      <p>THE EDIT | Effortless Confidence</p>
+      <p>IS117 Individual T-shirt Project</p>
+    </footer>
+  </body>
+</html>

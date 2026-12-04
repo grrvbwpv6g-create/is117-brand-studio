@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Discover THE EDIT, a minimalist white T-shirt storefront focused on effortless confidence and everyday styling."
+    />
+    <title>THE EDIT | Version B - Lifestyle-first</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="shop-ab.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <aside class="starter-notice" aria-label="Brand message">
+      <span> <strong>THE EDIT.</strong> Effortless Confidence. </span>
+      <a href="#product-title"
+        >Explore the Tee <span aria-hidden="true">↗</span></a
+      >
+    </aside>
+    <header class="site-header wrap">
+      <a
+        class="brand-link"
+        href="index.html"
+        aria-label="THE EDIT storefront home"
+        ><img
+          class="wordmark"
+          src="the-edit-logo.svg"
+          alt="THE EDIT logo"
+          width="175"
+          height="26"
+      /></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="nav-link" href="shop-b.html" aria-current="page">Shop</a>
+        <a class="nav-link" href="styleguide.html">Style guide</a>
+        <a class="nav-link" href="studio.html"
+          >Studio <span aria-hidden="true">↗</span></a
+        >
+      </nav>
+      <a class="bag-link" href="#demo-bag" aria-label="View demo bag"
+        >Demo bag <span id="bag-count" class="bag-count">0</span></a
+      >
+    </header>
+
+    <main id="main">
+      <section class="product-section wrap" aria-labelledby="product-title">
+        <div class="product-visual">
+          <div class="visual-label">
+            <span>001 / THE EDIT</span><span>EVERYDAY ESSENTIAL</span>
+          </div>
+          <img
+            class="shirt-image"
+            src="assets/white-shirt.svg"
+            alt="Plain white, unbranded short-sleeved T-shirt"
+            width="800"
+            height="880"
+            fetchpriority="high"
+          />
+          <div class="image-caption">
+            <span>Simple style. Effortless confidence.</span
+            ><span aria-hidden="true">↙</span>
+          </div>
+        </div>
+        <div class="product-information">
+          <p class="eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            THE EDIT / WHITE T-SHIRT
+          </p>
+
+          <h1 id="product-title">Confidence Begins With Simplicity.</h1>
+          <p class="product-intro">
+            A white T-shirt for effortless everyday styling.
+          </p>
+          <p class="muted product-description">
+            Meet THE EDIT's white T-shirt, a simple wardrobe essential for
+            creating your own everyday looks. Style it your way, from casual
+            outings to smart-casual occasions.
+          </p>
+
+          <p class="brand-unity">
+            For those who believe confidence starts with simplicity. THE EDIT
+            celebrates personal style, everyday versatility, and the freedom to
+            dress your way.
+          </p>
+
+          <div class="style-preference">
+            <p><strong>How would you style THE EDIT?</strong></p>
+            <p>Choose the look that fits your everyday style.</p>
+
+            <label for="style-choice">Your style:</label>
+            <select id="style-choice" name="style-choice">
+              <option value="">Choose a style (optional)</option>
+              <option value="casual">Casual</option>
+              <option value="smart-casual">Smart Casual</option>
+            </select>
+
+            <p id="style-suggestion" aria-live="polite">
+              Select a style to explore a styling suggestion.
+            </p>
+          </div>
+
+          <div class="price-row">
+            <p class="price">
+              <strong id="product-price">$28.00</strong> <span>USD</span>
+            </p>
+            <span class="micro-label">Fictional demo price</span>
+          </div>
+
+          <form id="product-form" class="product-form" novalidate>
+            <fieldset aria-describedby="size-help size-error">
+              <legend>Choose a size</legend>
+              <p id="size-help" class="field-help">
+                Demo sizes: S, M, L, and XL.
+              </p>
+              <div class="size-options">
+                <label class="size-option"
+                  ><input type="radio" name="size" value="S" /><span
+                    >S</span
+                  ></label
+                >
+                <label class="size-option"
+                  ><input type="radio" name="size" value="M" /><span
+                    >M</span
+                  ></label
+                >
+                <label class="size-option"
+                  ><input type="radio" name="size" value="L" /><span
+                    >L</span
+                  ></label
+                >
+                <label class="size-option"
+                  ><input type="radio" name="size" value="XL" /><span
+                    >XL</span
+                  ></label
+                >
+              </div>
+              <p id="size-error" class="field-error" role="alert" hidden>
+                Choose a size before adding the shirt to your demo bag.
+              </p>
+            </fieldset>
+
+            <details>
+              <summary>Size guide (fictional demo sizing)</summary>
+              <p>S: Small | M: Medium | L: Large | XL: Extra Large</p>
+              <p>Actual garment measurements are not available.</p>
+            </details>
+
+            <label for="quantity">Quantity</label>
+            <input
+              id="quantity"
+              name="quantity"
+              type="number"
+              min="1"
+              max="10"
+              step="1"
+              value="1"
+              required
+            />
+            <p id="quantity-error" class="field-error" role="alert" hidden>
+              Enter a whole number between 1 and 10.
+            </p>
+            <button class="button button-primary add-button" type="submit">
+              Add to demo bag <span aria-hidden="true">↗</span>
+            </button>
+          </form>
+          <p class="demo-disclaimer">
+            Classroom demonstration only. Use fictional information. No real
+            purchases or payments.
+          </p>
+          <dl class="product-facts">
+            <div>
+              <dt>Color</dt>
+              <dd>White</dd>
+            </div>
+
+            <div>
+              <dt>Brand identity</dt>
+              <dd>THE EDIT — Effortless Confidence</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section
+        id="demo-bag"
+        class="bag-section wrap"
+        aria-labelledby="bag-title"
+      >
+        <div>
+          <p class="eyebrow">A small working interaction</p>
+          <h2 id="bag-title">Your demo bag.</h2>
+        </div>
+        <div class="bag-details">
+          <p
+            id="bag-status"
+            class="bag-message"
+            role="status"
+            aria-live="polite"
+            aria-atomic="true"
+          >
+            Your demo bag is empty. Choose a size to try it.
+          </p>
+          <ul id="bag-items" class="bag-items"></ul>
+          <p>
+            <strong>Total: <span id="bag-total">$0.00</span></strong>
+          </p>
+
+          <form id="checkout-form" novalidate>
+            <h3>Demo Checkout</h3>
+            <p>Use fictional information only. No payment required.</p>
+
+            <label for="demo-name">Fictional customer name</label>
+            <input
+              id="demo-name"
+              type="text"
+              placeholder="Demo Shopper"
+              required
+            />
+
+            <p id="checkout-error" class="field-error" role="alert" hidden></p>
+
+            <button
+              id="place-order"
+              class="button button-primary"
+              type="submit"
+              disabled
+            >
+              Place Demo Order
+            </button>
+          </form>
+
+          <p id="order-confirmation" role="status"></p>
+
+          <section aria-labelledby="history-title">
+            <h3 id="history-title">Order History</h3>
+            <p id="history-status" role="status">
+              No saved demo orders found. Choose a shirt to start shopping.
+            </p>
+            <ul id="order-history"></ul>
+            <a href="#product-title">Return to shopping</a>
+            <button id="clear-history" class="text-button" type="button">
+              Clear Order History
+            </button>
+          </section>
+          <button id="clear-bag" class="text-button" type="button" disabled>
+            Empty demo bag
+          </button>
+          <p class="field-help">
+            The shopping bag resets on reload, but completed demo orders are
+            saved in this browser.
+          </p>
+        </div>
+      </section>
+
+      <section class="starter-next wrap" aria-labelledby="next-title">
+        <p class="eyebrow">For the person building this site</p>
+        <h2 id="next-title">Everyday Style.<br />Effortless Confidence.</h2>
+        <div>
+          <p>
+            THE EDIT believes confidence begins with simplicity. Discover a
+            versatile approach to everyday styling built around the classic
+            white T-shirt.
+          </p>
+          <a class="button button-secondary" href="studio.html"
+            >See the studio brief <span aria-hidden="true">↗</span></a
+          >
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer wrap">
+      <p>
+        THE EDIT <span class="footer-separator"> / </span>
+        Effortless Confidence
+      </p>
+      <p class="footer-tagline">Fictional product. Real design decisions.</p>
+      <a href="https://github.com/grrvbwpv6g-create/is117-brand-studio#readme"
+        >Project README <span aria-hidden="true">↗</span></a
+      >
+    </footer>
+  </body>
+</html>
