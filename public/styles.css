@@ -1365,3 +1365,52 @@ body .starter-next {
   color: #5c625d;
   line-height: 1.6;
 }
+
+/* Peer feedback improvements - Issue #14 */
+
+.quantity-label {
+  display: block;
+  margin-top: 1rem;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+#quantity {
+  display: block;
+  width: 100%;
+  max-width: 10rem;
+  min-height: 3rem;
+  padding: 0.75rem;
+  border: 2px solid var(--color-ink);
+  background: var(--color-white);
+  color: var(--color-ink);
+  font-size: 1rem;
+}
+
+.checkout-link {
+  display: flex;
+  justify-content: center;
+  margin-top: 0.75rem;
+  text-align: center;
+}
+
+#checkout-form {
+  padding: 1.25rem;
+  margin-block: 1.5rem;
+  border: 1px solid var(--color-ink);
+  background: var(--color-white);
+  scroll-margin-top: 1rem;
+}
+
+#checkout-form h3 {
+  margin-top: 0;
+  font-size: 1.4rem;
+}
+
+#demo-name {
+  display: block;
+  width: 100%;
+  min-height: 2.75rem;
+  padding: 0.5rem;
+  margin-block: 0.5rem 1rem;
+}
