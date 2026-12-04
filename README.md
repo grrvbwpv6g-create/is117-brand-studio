@@ -72,3 +72,13 @@ npm run check
 ## AI assistance
 
 AI assistance supported brand exploration, copy and design suggestions, implementation, troubleshooting, and testing. The student selected THE EDIT and its modernist direction and reviewed the resulting project. See [LEARNING.md](LEARNING.md) for the concise record of contributions and assistance.
+
+## Build A/B
+
+- [Build A/B Record](https://grrvbwpv6g-create.github.io/is117-brand-studio/build.html)
+- [Version A - Product-first](https://grrvbwpv6g-create.github.io/is117-brand-studio/shop-a.html)
+- [Version B - Lifestyle-first](https://grrvbwpv6g-create.github.io/is117-brand-studio/shop-b.html)
+- [Implementation Issue #12](https://github.com/grrvbwpv6g-create/is117-brand-studio/issues/12)
+
+Both A/B versions support demo checkout and browser-based order recovery.
+The original storefront remains available as the earlier prototype.
