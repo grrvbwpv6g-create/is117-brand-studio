@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>THE EDIT | Improve</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header wrap">
+      <a href="index.html">THE EDIT</a>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Storefront</a> |
+        <a href="plan.html">Project Plan</a> |
+        <a href="build.html">Build A/B</a> |
+        <a href="improve.html" aria-current="page">Improve</a>
+      </nav>
+    </header>
+    <main class="wrap" id="improve">
+      <h1>THE EDIT — Improve</h1>
+      <p>Ghazia Javed | IS117-007 | Fall 2026</p>
+      <p>Record updated December 7, 2026.</p>
+      <p>
+        <strong>Status:</strong> Improvements published and peer interface
+        feedback received. Full independent shopping retry pending.
+      </p>
+      <section>
+        <h2>1. Launch decision</h2>
+        <p>
+          I selected Version A, the product-first layout, because it prioritizes
+          price, size, quantity, and purchasing controls for busy young
+          professionals. Version B emphasizes styling first. Both use the same
+          fictional $28 shirt and checkout logic.
+        </p>
+        <ul>
+          <li><a href="shop-a.html">Version A — selected launch version</a></li>
+          <li>
+            <a href="shop-b.html">Version B — lifestyle-first alternative</a>
+          </li>
+          <li>
+            <a href="build.html">Build results and original order records</a>
+          </li>
+          <li><a href="plan.html">Project plan and five user stories</a></li>
+          <li>
+            <a href="https://github.com/grrvbwpv6g-create/is117-brand-studio">
+              GitHub repository
+            </a>
+          </li>
+        </ul>
+      </section>
+      <section>
+        <h2>2. Independent classmate review</h2>
+        <p>Reviewer: Muniba Sarwar (mfnu906-ship-it), December 3, 2026.</p>
+        <p>
+          The assigned task was to buy two Medium white T-shirts using fictional
+          information in each version, then reload and recover the order. Muniba
+          reported that both purchases succeeded and that the reference and
+          total remained visible after refreshing.
+        </p>
+        <p>
+          She preferred Version B for its clearer product and checkout
+          information, and suggested making the quantity selector and checkout
+          access more noticeable.
+        </p>
+        <p>
+          <a
+            href="https://github.com/grrvbwpv6g-create/is117-brand-studio/issues/14"
+          >
+            Peer feedback and decision — Issue #14
+          </a>
+        </p>
+        <p>
+          The issue documents independent testing. A separate observation of the
+          shopper explaining the offer and the role swap is not documented in
+          this record.
+        </p>
+      </section>
+      <section>
+        <h2>3. Feedback decisions and meaningful changes</h2>
+        <ul>
+          <li>
+            Accepted: enlarged the quantity selector and emphasized its label.
+          </li>
+          <li>
+            Accepted: added direct access to demo checkout in both versions.
+          </li>
+          <li>Accepted: made the checkout section more visually noticeable.</li>
+          <li>
+            Retained Version A despite the preference for B because its
+            product-first structure supports the intended audience. One peer
+            preference does not establish which version all shoppers prefer.
+          </li>
+        </ul>
+        <p>
+          The changes preserve the original differences between the layouts.
+          <a
+            href="https://github.com/grrvbwpv6g-create/is117-brand-studio/pull/15"
+          >
+            Merged Pull Request #15
+          </a>
+          references Issue #14 and documents the implementation.
+        </p>
+      </section>
+      <section>
+        <h2>4. Reviewer retry and remaining evidence</h2>
+        <p>
+          Muniba reviewed the revised interface and confirmed that the quantity
+          selector was easier to notice and the direct checkout link made
+          shopping more convenient.
+        </p>
+        <p>
+          <a
+            href="https://github.com/grrvbwpv6g-create/is117-brand-studio/issues/14#issuecomment-7401768630"
+          >
+            Reviewer follow-up after the fix
+          </a>
+        </p>
+        <p>
+          The follow-up does not explicitly record a new order reference or
+          total after a complete repeated purchase. On December 7, Issue #14 was
+          reopened and a full retry was requested on Version A.
+        </p>
+        <p>
+          <a
+            href="https://github.com/grrvbwpv6g-create/is117-brand-studio/issues/14#issuecomment-7495056559"
+          >
+            Full-task retry request
+          </a>
+        </p>
+        <p>
+          Next check: explain the offer, select Medium and quantity two, place a
+          fictional demo order, record its reference and $56.00 total, reload,
+          and compare both values. Confirm the phone layout. Record the actual
+          result before closing the issue. Contact Professor Williams if the
+          reviewer is still unavailable.
+        </p>
+      </section>
+      <section>
+        <h2>5. Verification and user stories</h2>
+        <p>
+          Pull Request #15 records all 14 Playwright browser tests passing after
+          the storefront changes. The earlier personal Safari order references
+          and matching $56.00 totals are preserved in the Build record.
+        </p>
+        <ul>
+          <li>Story 1: both versions display the fictional $28 price.</li>
+          <li>
+            Story 2: automated size selection and validation passed; physical
+            phone size-guide verification remains undocumented.
+          </li>
+          <li>Story 3: two Medium shirts produce a $56.00 demo total.</li>
+          <li>Story 4: demo checkout generates an order reference.</li>
+          <li>
+            Story 5: automated reload checks recover the same reference and
+            total; clearing history shows an empty-history message.
+          </li>
+          <li>
+            Phone layout: automated 375-pixel viewport checks passed. This is
+            not a substitute for a physical phone review.
+          </li>
+        </ul>
+        <p>
+          <a
+            href="https://github.com/grrvbwpv6g-create/is117-brand-studio/blob/main/tests/browser/shop-ab.spec.js"
+          >
+            Purchase, recovery, and mobile browser tests
+          </a>
+        </p>
+      </section>
+      <section>
+        <h2>6. AI assistance and limitations</h2>
+        <p>
+          ChatGPT helped review the feedback, implement the earlier interface
+          changes, and prepare this evidence record. The launch decision and
+          peer responses come from the existing project record and Issue #14. No
+          new human observations or order references were invented.
+        </p>
+        <p>
+          The shared JavaScript calculates the total and uses localStorage to
+          save and recover completed demo orders in the same browser. This is a
+          classroom prototype, not a real payment or ordering service.
+        </p>
+      </section>
+    </main>
+    <footer class="site-footer wrap">
+      <p>THE EDIT | Effortless Confidence</p>
+      <p>IS117 Individual T-shirt Project</p>
+    </footer>
+  </body>
+</html>
