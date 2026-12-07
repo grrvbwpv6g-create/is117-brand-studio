@@ -82,3 +82,9 @@ AI assistance supported brand exploration, copy and design suggestions, implemen
 
 Both A/B versions support demo checkout and browser-based order recovery.
 The original storefront remains available as the earlier prototype.
+
+## Improve
+
+- [Improve record](https://grrvbwpv6g-create.github.io/is117-brand-studio/improve.html)
+- [Peer feedback and retry request #14](https://github.com/grrvbwpv6g-create/is117-brand-studio/issues/14)
+- [Implemented improvements #15](https://github.com/grrvbwpv6g-create/is117-brand-studio/pull/15)
