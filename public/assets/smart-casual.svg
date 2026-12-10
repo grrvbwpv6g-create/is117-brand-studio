@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" role="img" aria-labelledby="title desc">
+  <title id="title">Smart casual styling illustration</title>
+  <desc id="desc">A young adult professional wearing a white crew-neck T-shirt, tailored charcoal trousers, and loafers.</desc>
+  <rect width="800" height="640" fill="#e7e8e1"/>
+  <rect x="27" y="27" width="746" height="586" fill="none" stroke="#c8ccc1"/>
+  <ellipse cx="405" cy="586" rx="124" ry="12" fill="#c9cdc2"/>
+  <path d="M357 141Q330 104 345 65Q355 32 396 32Q440 33 448 78L451 160 419 177 354 164Z" fill="#342b28"/>
+  <path d="M368 110L366 155 402 181 430 152 422 111Z" fill="#b77d58"/>
+  <path d="M365 65Q389 42 429 68L430 101Q427 133 402 143Q374 134 365 103Z" fill="#c9926a"/>
+  <path d="M358 83Q350 47 390 43Q432 39 438 79Q410 75 392 57Q382 76 358 83Z" fill="#342b28"/>
+  <path d="M382 91h6m23 0h6M393 118q8 4 15 0" stroke="#694c40" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+  <path d="M343 196L320 279 333 351Q335 361 344 359L350 354 344 277 368 221ZM455 196L480 279 465 350Q461 360 452 356L449 349 457 277 432 221Z" fill="#c9926a"/>
+  <path d="M367 151Q400 177 430 151L466 170 487 228 451 245 437 215 443 322 357 322 364 215 347 245 311 228 334 170Z" fill="#fdfdf9" stroke="#cfd2c9" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M367 151Q400 191 430 151M363 213L358 310M438 213L443 310" fill="none" stroke="#d9dcd3" stroke-width="2"/>
+  <path d="M357 310L444 310 453 383 435 565 402 565 398 414 387 565 354 565 342 383Z" fill="#363a39"/>
+  <path d="M358 322H443M399 323V398M367 340L358 372M432 340L443 372M370 397L369 551M420 398L421 551" fill="none" stroke="#686d68" stroke-width="2"/>
+  <path d="M353 559L387 559 392 580Q391 590 377 590H326Q318 586 327 578ZM402 559H435L461 578Q468 588 456 590H405Q396 587 399 578Z" fill="#222725"/>
+  <path d="M466 285L498 285 508 356 457 356Z" fill="#a68e73"/>
+  <path d="M471 286V274Q481 251 493 274V286" fill="none" stroke="#806951" stroke-width="4"/>
+  <g fill="#4a5048" font-family="Arial, sans-serif">
+    <text x="64" y="78" font-size="15" letter-spacing="4">THE EDIT.</text>
+    <text x="64" y="101" font-size="11" letter-spacing="2">STYLE STUDY / 01</text>
+    <text x="64" y="550" font-size="13" letter-spacing="2">SMART CASUAL</text>
+    <text x="64" y="574" font-size="12">White tee. Tailored trousers.</text>
+  </g>
+</svg>
